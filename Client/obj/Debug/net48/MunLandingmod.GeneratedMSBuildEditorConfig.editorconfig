@@ -1,6 +1,6 @@
 is_global = true
 build_property.RootNamespace = MunLandingmod
-build_property.ProjectDir = C:\Users\user\Desktop\MunLandingmod\
+build_property.ProjectDir = C:\Users\user\Desktop\MunLandingmod\Client\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.CsWinRTUseWindowsUIXamlProjections = false

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\user\\Desktop\\MunLandingmod\\MunLandingmod.csproj": {}
+    "C:\\Users\\user\\Desktop\\MunLandingmod\\Client\\MunLandingmod.csproj": {}
   },
   "projects": {
-    "C:\\Users\\user\\Desktop\\MunLandingmod\\MunLandingmod.csproj": {
+    "C:\\Users\\user\\Desktop\\MunLandingmod\\Client\\MunLandingmod.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Desktop\\MunLandingmod\\MunLandingmod.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Desktop\\MunLandingmod\\Client\\MunLandingmod.csproj",
         "projectName": "MunLandingmod",
-        "projectPath": "C:\\Users\\user\\Desktop\\MunLandingmod\\MunLandingmod.csproj",
+        "projectPath": "C:\\Users\\user\\Desktop\\MunLandingmod\\Client\\MunLandingmod.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Desktop\\MunLandingmod\\obj\\",
+        "outputPath": "C:\\Users\\user\\Desktop\\MunLandingmod\\Client\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config"

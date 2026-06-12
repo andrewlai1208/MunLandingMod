@@ -8,3 +8,13 @@ C:\Users\user\Desktop\MunLandingmod\bin\Debug\net48\MunLandingmod.dll
 C:\Users\user\Desktop\MunLandingmod\bin\Debug\net48\MunLandingmod.pdb
 C:\Users\user\Desktop\MunLandingmod\obj\Debug\net48\MunLandingmod.dll
 C:\Users\user\Desktop\MunLandingmod\obj\Debug\net48\MunLandingmod.pdb
+C:\Users\user\Desktop\MunLandingmod\Client\bin\Debug\net48\MunLandingmod.dll
+C:\Users\user\Desktop\MunLandingmod\Client\bin\Debug\net48\MunLandingmod.pdb
+C:\Users\user\Desktop\MunLandingmod\Client\obj\Debug\net48\MunLandingmod.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\MunLandingmod\Client\obj\Debug\net48\MunLandingmod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\MunLandingmod\Client\obj\Debug\net48\MunLandingmod.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\MunLandingmod\Client\obj\Debug\net48\MunLandingmod.AssemblyInfo.cs
+C:\Users\user\Desktop\MunLandingmod\Client\obj\Debug\net48\MunLandingmod.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\MunLandingmod\Client\obj\Debug\net48\MunLandingmod.sourcelink.json
+C:\Users\user\Desktop\MunLandingmod\Client\obj\Debug\net48\MunLandingmod.dll
+C:\Users\user\Desktop\MunLandingmod\Client\obj\Debug\net48\MunLandingmod.pdb

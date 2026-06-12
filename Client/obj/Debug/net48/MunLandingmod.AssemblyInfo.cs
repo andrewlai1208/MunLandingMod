@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MunLandingmod")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c8206f374e929981f00e6e85076ab4767322bf49")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+11a64ac16ec1b634a496111613ec33a91ec16b8a")]
 [assembly: System.Reflection.AssemblyProductAttribute("MunLandingmod")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MunLandingmod")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
